@@ -6,6 +6,8 @@ A desktop tool that reads the public ranking screens of TikTok LIVE on an Androi
 
 ---
 
+![Rank Scraper window with ranking types, username lookup and log](screenshots/main-window.jpg)
+
 ## 1. What it does
 
 The tool answers two questions for a list of TikTok LIVE creators:
