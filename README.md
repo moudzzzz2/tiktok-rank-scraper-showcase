@@ -37,9 +37,9 @@ flowchart LR
 4. The top-three podium and the regular rows have different layouts, and both are collected.
 5. A new timestamped CSV is saved with run number, name and score.
 
-![Illustration of a scrape in progress](screenshots/scrape-log.png)
+![Illustration of a scrape in progress](screenshots/scrape-log-v2.png)
 
-![Illustration of the scraped list](screenshots/scraped-list.png)
+![Illustration of the scraped list](screenshots/scraped-list-v2.png)
 
 ## Stage 2: finding the @usernames
 
@@ -48,7 +48,7 @@ flowchart LR
 3. It reads each result as a handle and nickname pair.
 4. A handle counts as confirmed only when the nickname matches exactly.
 
-![Illustration of usernames with their match status](screenshots/handles.png)
+![Illustration of usernames with their match status](screenshots/handles-v2.png)
 
 | Status | Meaning |
 |---|---|
