@@ -2,7 +2,7 @@
 
 **Turns a TikTok LIVE ranking on a phone into a spreadsheet of creators and their @usernames.** A Windows desktop app that reads an Android phone over USB.
 
-> The code is private. The first picture is the real app window. Pictures marked *Mockup* are illustrations with made-up data.
+> The code is private.
 
 ## The problem
 
@@ -37,18 +37,12 @@ flowchart LR
 4. The top-three podium and the regular rows have different layouts, and both are collected.
 5. A new timestamped CSV is saved with run number, name and score.
 
-![Mockup of a scrape in progress](screenshots/scrape-log.png)
-
-![Mockup of the scraped list](screenshots/scraped-list.png)
-
 ## Stage 2: finding the @usernames
 
 1. You pick a scraped file and how many names to look up.
 2. For each name the tool opens search, types the name and opens the Users tab.
 3. It reads each result as a handle and nickname pair.
 4. A handle counts as confirmed only when the nickname matches exactly.
-
-![Mockup of usernames with their match status](screenshots/handles.png)
 
 | Status | Meaning |
 |---|---|
