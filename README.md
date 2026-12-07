@@ -79,13 +79,3 @@ flowchart LR
 | A common name can return the wrong account | Every handle is checked against the nickname |
 | Old rows linger after switching tabs | It waits until two readings agree |
 | The wrong league could be saved under a label | The scrape is refused if the league differs |
-
-## Limits
-
-- You open the ranking screen on the phone yourself.
-- TikTok updates can change its screens and break reading.
-- Each username lookup takes several seconds.
-
-## Tools
-
-Python · Windows · Android over USB (adb) · a companion Android app · CSV
